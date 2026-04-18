@@ -1,0 +1,12 @@
+services:
+  - name: fleet-customer-portal
+    type: web-service
+    repo: https://github.com/bumahkib7/fleet-customer-portal
+    branch: main
+    runtime: nodejs
+    build_command: pnpm install && pnpm build
+    start_command: pnpm start
+    port: 3001
+    env:
+      NODE_ENV: production
+      NEXT_PUBLIC_API_URL: https://api.fleetcopilots.de/api/v1
